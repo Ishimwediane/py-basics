@@ -89,7 +89,7 @@ def find_user(user_id:integer)->Optional[Dict[str,str]]:
         return {"name":"Diane","age":"23"}
     return None
 
-num=[1,2,3,4,5]
+num=[1,2,3,4,5] 
 names=["Diane","Ishimwe","Mukamusoni"]
 mixes=[1,"Diane",2.5,True]
 
@@ -109,5 +109,22 @@ print(names)
 
 coordinates=(10,20)
 print(coordinates[0])
-coordinates[0]=15
-print(coordinates)
+
+dictionary={"name":"Diane","age":23,"training":"Amali"}
+print(dictionary)
+print(dictionary["name"])
+print(dictionary["age"])
+print(dictionary.get("training"))
+print(dictionary.get("hello"))
+del dictionary["name"]
+print(dictionary)
+print(dictionary.items())
+print(dictionary.keys())
+print(dictionary.values())
+
+nested_users={
+    "user1":{"name":"mugisha","email":"mugisha@gmail.com"},
+    "user2":{"name":"iranzi","email":"iranzi@gmail.com"}
+}
+print(nested_users)
+print(nested_users["user1"]["name"])
