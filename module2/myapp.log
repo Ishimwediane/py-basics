@@ -1,0 +1,4 @@
+INFO:myapp:hello
+WARNING:myapp:warning
+ERROR:myapp:error
+CRITICAL:myapp:critical
